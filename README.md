@@ -115,7 +115,4 @@ npm test
 
 ---
 
-## Screenshots
-
-> _Add screenshots of the Sign In / Register screen, Task Dashboard (Pending/Overdue/Upcoming/Completed), Create/Edit Task modal, and Profile modal before final submission._
 # getfly-technologies-taskvault-todo
